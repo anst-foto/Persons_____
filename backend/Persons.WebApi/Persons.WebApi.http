@@ -1,6 +1,37 @@
-@Persons.WebApi_HostAddress = http://localhost:5151
+@url = http://localhost:5151/api/v1/persons
+@id = D16D80AF-7340-46D7-9075-72BF5F445352
 
-GET {{Persons.WebApi_HostAddress}}/weatherforecast/
+###
+GET {{url}}/
 Accept: application/json
 
 ###
+POST {{url}}/
+Content-Type: application/json
+Accept: application/json
+
+{
+"Id": "{{id}}",
+"LastName": "Starinin",
+"FirstName": "Andrey",
+"DateOfBirth": "1986-02-18"
+}
+
+###
+GET {{url}}/{{id}}
+Accept: application/json
+
+###
+PUT {{url}}/
+Content-Type: application/json
+
+{
+"Id": "{{id}}",
+"LastName": "Старинин",
+"FirstName": "Андрей",
+"DateOfBirth": "1986-02-18"
+}
+
+###
+DELETE {{url}}/{{id}}
+
