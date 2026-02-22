@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/backend/">
+    <Project Path="backend/Persons.WebApi/Persons.WebApi.csproj" />
+  </Folder>
   <Folder Name="/git/">
     <File Path=".editorconfig" />
     <File Path=".gitattributes" />
