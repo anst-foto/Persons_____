@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>Persons</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>Пользователи</h1>
+    </header>
+
+    <main>
+        <button id="load">Получить список пользователей</button>
+
+        <section>
+            <section id="list-of-persons">
+                <h2>Список пользователей</h2>
+
+                <ul id="persons"></ul>
+            </section>
+
+            <section id="person-details">
+                <form id="person-form">
+                    <h2>Данные пользователя</h2>
+
+                    <div>
+                        <label for="id">ID</label>
+                        <input type="text" id="id">
+                    </div>
+                    <div>
+                        <label for="last-name">Фамилия</label>
+                        <input type="text" id="last-name">
+                    </div>
+                    <div>
+                        <label for="first-name">Имя</label>
+                        <input type="text" id="first-name">
+                    </div>
+                    <div>
+                        <label for="date-of-birth">Дата рождения</label>
+                        <input type="date" id="date-of-birth">
+                    </div>
+                    <div>
+                        <button type="submit">Сохранить</button>
+                        <button type="reset">Очистить</button>
+                    </div>
+                </form>
+            </section>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; Старинин Андрей, <time datetime="2026">2026</time></p>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

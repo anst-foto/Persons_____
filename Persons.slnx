@@ -2,6 +2,14 @@
   <Folder Name="/backend/">
     <Project Path="backend/Persons.WebApi/Persons.WebApi.csproj" />
   </Folder>
+  <Folder Name="/frontend/">
+    <File Path="frontend/.editorconfig" />
+    <File Path="frontend/index.html" />
+    <File Path="frontend/package.json" />
+    <File Path="frontend/script.js" />
+    <File Path="frontend/styles.css" />
+    <File Path="frontend/styles.less" />
+  </Folder>
   <Folder Name="/git/">
     <File Path=".editorconfig" />
     <File Path=".gitattributes" />

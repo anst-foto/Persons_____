@@ -1,0 +1,16 @@
+{
+  "name": "persons",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "author": "Starinin Andrey",
+  "main": "index.html",
+  "scripts": {
+    "build": "lessc styles.less styles.css"
+  },
+  "devDependencies": {
+    "less": "^4.5.1"
+  }
+}
