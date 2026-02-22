@@ -14,10 +14,23 @@ using Persons.WebApi;
 using Persons.WebApi.Model;
 
 const string version = "v1";
+const string corsPolicyName = "MyAllowSpecificOrigins";
 
 var cts = new CancellationTokenSource();
 
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy(name: corsPolicyName,
+        policy =>
+        {
+            policy
+                .AllowAnyOrigin()
+                .AllowAnyMethod()
+                .AllowAnyHeader();
+        });
+});
 
 var connection = builder.Configuration.GetConnectionString("DefaultConnection");
 if (connection == null)
@@ -41,6 +54,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.UseCors(corsPolicyName);
 
 var api = app.MapGroup($"/api/{version}/persons");
 api.MapGet("/", async (DataBaseContext context) =>
